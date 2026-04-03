@@ -1,0 +1,22 @@
+{
+  "agent_id": "test_agent",
+  "state": {
+    "agent_skills": {
+      "last_injected_xml": "\n\n<available_skills>\n<skill>\n<name>agent-handoff</name>\n<description>Leave simple handoff notes and artifacts for other agents in the same session.</description>\n<location>/Users/kaushikdas/Projects/test-agent/src/utils/strands/prompt/skills/agent-handoff/SKILL.md</location>\n</skill>\n<skill>\n<name>session-files</name>\n<description>Read and write files inside the current session so agents can collaborate through shared session storage.</description>\n<location>/Users/kaushikdas/Projects/test-agent/src/utils/strands/prompt/skills/session-files/SKILL.md</location>\n</skill>\n</available_skills>"
+    }
+  },
+  "conversation_manager_state": {
+    "__name__": "SlidingWindowConversationManager",
+    "removed_message_count": 79,
+    "model_call_count": 0
+  },
+  "_internal_state": {
+    "interrupt_state": {
+      "interrupts": {},
+      "context": {},
+      "activated": false
+    }
+  },
+  "created_at": "2026-04-03T16:48:58.989585+00:00",
+  "updated_at": "2026-04-03T19:07:22.686597+00:00"
+}

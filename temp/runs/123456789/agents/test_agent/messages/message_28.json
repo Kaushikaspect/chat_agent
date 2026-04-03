@@ -1,0 +1,22 @@
+{
+  "message": {
+    "role": "user",
+    "content": [
+      {
+        "toolResult": {
+          "toolUseId": "call_94108154",
+          "status": "success",
+          "content": [
+            {
+              "text": "4"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "message_id": 28,
+  "redact_message": null,
+  "created_at": "2026-04-03T17:20:15.507415+00:00",
+  "updated_at": "2026-04-03T17:20:15.507419+00:00"
+}

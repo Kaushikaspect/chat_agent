@@ -1,0 +1,14 @@
+{
+  "message": {
+    "role": "assistant",
+    "content": [
+      {
+        "text": "London 😊"
+      }
+    ]
+  },
+  "message_id": 83,
+  "redact_message": null,
+  "created_at": "2026-04-03T19:04:58.923340+00:00",
+  "updated_at": "2026-04-03T19:04:58.923346+00:00"
+}

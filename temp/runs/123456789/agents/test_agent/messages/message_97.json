@@ -1,0 +1,14 @@
+{
+  "message": {
+    "role": "assistant",
+    "content": [
+      {
+        "text": "Bye! 😊"
+      }
+    ]
+  },
+  "message_id": 97,
+  "redact_message": null,
+  "created_at": "2026-04-03T19:07:22.685150+00:00",
+  "updated_at": "2026-04-03T19:07:22.685157+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "message": {
+    "role": "assistant",
+    "content": [
+      {
+        "toolUse": {
+          "toolUseId": "call_47091395",
+          "name": "calculator",
+          "input": {
+            "expression": "4+8+90"
+          }
+        }
+      }
+    ]
+  },
+  "message_id": 5,
+  "redact_message": null,
+  "created_at": "2026-04-03T16:53:10.348996+00:00",
+  "updated_at": "2026-04-03T16:53:10.349002+00:00"
+}

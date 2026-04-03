@@ -1,0 +1,14 @@
+{
+  "message": {
+    "role": "user",
+    "content": [
+      {
+        "text": "what is 8 * 9 + 8"
+      }
+    ]
+  },
+  "message_id": 22,
+  "redact_message": null,
+  "created_at": "2026-04-03T17:19:38.288071+00:00",
+  "updated_at": "2026-04-03T17:19:38.288081+00:00"
+}

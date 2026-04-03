@@ -1,0 +1,20 @@
+{
+  "message": {
+    "role": "assistant",
+    "content": [
+      {
+        "toolUse": {
+          "toolUseId": "call_83529072",
+          "name": "calculator",
+          "input": {
+            "expression": "60/12"
+          }
+        }
+      }
+    ]
+  },
+  "message_id": 93,
+  "redact_message": null,
+  "created_at": "2026-04-03T19:06:15.963362+00:00",
+  "updated_at": "2026-04-03T19:06:15.963370+00:00"
+}

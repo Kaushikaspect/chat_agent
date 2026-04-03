@@ -1,0 +1,14 @@
+{
+  "message": {
+    "role": "assistant",
+    "content": [
+      {
+        "text": "72"
+      }
+    ]
+  },
+  "message_id": 87,
+  "redact_message": null,
+  "created_at": "2026-04-03T19:05:21.997914+00:00",
+  "updated_at": "2026-04-03T19:05:21.997918+00:00"
+}

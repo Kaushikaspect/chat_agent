@@ -1,0 +1,21 @@
+{
+  "message": {
+    "role": "assistant",
+    "content": [
+      {
+        "toolUse": {
+          "toolUseId": "call_28134983",
+          "name": "letter_counter",
+          "input": {
+            "word": "Mississippi",
+            "letter": "s"
+          }
+        }
+      }
+    ]
+  },
+  "message_id": 41,
+  "redact_message": null,
+  "created_at": "2026-04-03T17:20:47.086517+00:00",
+  "updated_at": "2026-04-03T17:20:47.086552+00:00"
+}

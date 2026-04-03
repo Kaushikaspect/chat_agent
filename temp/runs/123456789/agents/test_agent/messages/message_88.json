@@ -1,0 +1,14 @@
+{
+  "message": {
+    "role": "user",
+    "content": [
+      {
+        "text": "how many letters are in the word apple"
+      }
+    ]
+  },
+  "message_id": 88,
+  "redact_message": null,
+  "created_at": "2026-04-03T19:05:37.466877+00:00",
+  "updated_at": "2026-04-03T19:05:37.466890+00:00"
+}
