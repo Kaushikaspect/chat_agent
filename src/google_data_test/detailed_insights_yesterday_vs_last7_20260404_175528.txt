@@ -1,0 +1,247 @@
+DETERMINISTIC EVIDENCE
+================================================================================
+IMPORTANT CONTEXT:
+- yesterday is the current comparison period.
+- last7 is the baseline period.
+- For fair comparison, multi-day baseline windows like last7 and last30 are converted into per-day averages.
+- This means the baseline represents typical daily performance, not the raw total over 7 or 30 days.
+- Differences below therefore reflect deviation from normal daily performance, not simple raw totals.
+
+Comparison: yesterday vs last7
+
+Overall metrics
+- yesterday: impressions=181019, clicks=3695, cost=5792.27, conversions=67.0, ctr=2.04%, cpc=1.57, cvr=1.81%, cpa=86.46
+- last7: impressions=120360.25, clicks=2878.18, cost=10585.05, conversions=129.94, ctr=2.39%, cpc=3.68, cvr=4.51%, cpa=81.46
+
+Percentage change
+- Impressions: 50.4%
+- Clicks: 28.38%
+- Cost: -45.28%
+- Conversions: -48.44%
+- CTR: -14.64%
+- CPC: -57.34%
+- CVR: -59.87%
+- CPA: 6.14%
+
+Performance deviation signals
+- No major spike or collapse detected against baseline
+
+Business signals (current period)
+- total_cost: 5792.27
+- total_clicks: 3695
+- total_conversions: 67.0
+- active_campaigns: 317
+- converting_campaigns: 46
+- non_converting_campaigns: 271
+- wasted_spend: 1328.11
+- waste_percentage: 22.93
+- traffic_not_converting_cost: 458.14
+- expensive_click_cost: 4683.81
+- post_click_problem_cost: 306.46
+- avg_clicks_per_campaign: 11.66
+- avg_cost_per_campaign: 18.27
+
+Business signals (baseline period)
+- total_cost: 10585.05
+- total_clicks: 2878.18
+- total_conversions: 129.94
+- active_campaigns: 425
+- converting_campaigns: 180
+- non_converting_campaigns: 245
+- wasted_spend: 84.89
+- waste_percentage: 0.8
+- traffic_not_converting_cost: 168.27
+- expensive_click_cost: 8767.21
+- post_click_problem_cost: 103.73
+- avg_clicks_per_campaign: 6.77
+- avg_cost_per_campaign: 24.91
+
+High spend but no leads
+- Drainage - Aspect | Drainage - Greater London - East SE - Exact | cost=117.84 | clicks=6 | conversions=0 | ctr=7.79% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Plumbing - London | Plumbing London - Generic - Transactional | cost=116.48 | clicks=6 | conversions=0 | ctr=6.9% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Drainage - East & South East | Drainage - Cambridgeshire - Generic | cost=102.59 | clicks=7 | conversions=0 | ctr=6.6% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Drainage - East & South East | Drainage - Kent - Generic | cost=101.19 | clicks=4 | conversions=0 | ctr=8.7% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Drainage - Aspect | Drainage - Location - Outer London - Campaign | cost=97.55 | clicks=2 | conversions=0 | ctr=8.7% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Plumbing & Heating - Central London | Display Demand Gen Plumbing Greater London - Non Conv | cost=85.75 | clicks=823 | conversions=0 | ctr=4.16% | cvr=0.0% | flags=['wasteful_spend', 'traffic_not_converting', 'low_conversion_rate', 'high_visibility_no_leads', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Drainage - East & South East | Drainage - Norfolk - Generic | cost=83.24 | clicks=5 | conversions=0 | ctr=7.94% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Drainage - South West | Drainage - West Sussex - Generic | cost=81.43 | clicks=3 | conversions=0 | ctr=4.62% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Drainage - Aspect | Drainage Tanker - Generic - B/E/P | cost=80.16 | clicks=4 | conversions=0 | ctr=21.05% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+- Drainage - East & South East | Drainage - Suffolk - Generic | cost=78.26 | clicks=6 | conversions=0 | ctr=10.53% | cvr=0.0% | flags=['wasteful_spend', 'expensive_clicks']
+
+Low CTR campaigns
+- Leak Detection - London - East/SE | Leak Detection - Cambridgeshire - PMax | impressions=16417 | clicks=168 | ctr=1.02% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Cambridgeshire - PMax | impressions=14205 | clicks=122 | ctr=0.86% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Kent - PMax | impressions=8963 | clicks=148 | ctr=1.65% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Norfolk - PMax | impressions=7837 | clicks=65 | ctr=0.83% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Oxfordshire - PMax | impressions=7660 | clicks=67 | ctr=0.87% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Norfolk - PMax | impressions=7486 | clicks=81 | ctr=1.08% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Essex - PMax | impressions=6730 | clicks=133 | ctr=1.98% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Oxfordshire - PMax | impressions=6437 | clicks=88 | ctr=1.37% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Suffolk - PMax | impressions=6143 | clicks=98 | ctr=1.6% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Suffolk - PMax | impressions=6043 | clicks=96 | ctr=1.59% | flags=['traffic_not_converting', 'low_ad_engagement', 'low_conversion_rate', 'high_visibility_no_leads', 'cheap_traffic_no_results']
+
+Expensive clicks but no leads
+
+Likely post-click problems
+- Plumbing & Heating - Central London | Display Demand Gen Plumbing Greater London - Non Conv | ctr=4.16% | clicks=823 | conversions=0 | cost=85.75 | flags=['wasteful_spend', 'traffic_not_converting', 'low_conversion_rate', 'high_visibility_no_leads', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Multi - Aspect | Pest Control - Rodents - PMax - Greater London | ctr=4.25% | clicks=59 | conversions=0 | cost=71.35 | flags=['wasteful_spend', 'traffic_not_converting', 'low_conversion_rate', 'high_visibility_no_leads', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Electrical - Greater London | Electricians - PMax - Greater London | ctr=5.78% | clicks=19 | conversions=0 | cost=50.53 | flags=['wasteful_spend', 'low_conversion_rate', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Brand - Aspect | Display Responsive Brand Homeowner | ctr=3.03% | clicks=113 | conversions=0 | cost=37.55 | flags=['traffic_not_converting', 'low_conversion_rate', 'high_visibility_no_leads', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Boiler Pressure Loss - Greater London - PMax | ctr=5.12% | clicks=82 | conversions=0 | cost=25.36 | flags=['traffic_not_converting', 'low_conversion_rate', 'high_visibility_no_leads', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Bedfordshire - PMax | ctr=3.08% | clicks=62 | conversions=0 | cost=17.21 | flags=['traffic_not_converting', 'low_conversion_rate', 'high_visibility_no_leads', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Norfolk - PMax | ctr=9.82% | clicks=27 | conversions=0 | cost=9.16 | flags=['traffic_not_converting', 'low_conversion_rate', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Leak Detection - Bedfordshire - PMax | ctr=31.37% | clicks=16 | conversions=0 | cost=5.34 | flags=['low_conversion_rate', 'post_click_problem_likely', 'cheap_traffic_no_results']
+- Leak Detection - London - East/SE | Boiler Pressure Loss - Greater London - PMax | ctr=4.95% | clicks=19 | conversions=0 | cost=4.21 | flags=['low_conversion_rate', 'post_click_problem_likely', 'cheap_traffic_no_results']
+
+Efficient lead generators
+- Brand - Aspect | Brand - Greater London - Exact Two | conversions=4.0 | cost=130.4 | cpa=32.6 | cvr=16.0% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Drainage - North West | Drainage - Buckinghamshire - Generic | conversions=4.0 | cost=103.74 | cpa=25.93 | cvr=80.0% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Electrical - Greater London | Electricians - Emergency - Greater London | conversions=3.0 | cost=75.73 | cpa=25.24 | cvr=33.33% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Brand - Aspect | Brand - Greater London - Exact Two | conversions=2.666666 | cost=51.44 | cpa=19.29 | cvr=19.05% | flags=['efficient_lead_generator']
+- Plumbing - London | Heating London - Generic - Transactional PE | conversions=2.5 | cost=97.09 | cpa=38.84 | cvr=83.33% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Drainage - Aspect | Drainage - Central and Inner London - Exact | conversions=2.0 | cost=70.95 | cpa=35.48 | cvr=33.33% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Leak Detection - London - East/SE | LocalServicesCampaign:SystemGenerated:0006387830aafae8 | conversions=2.0 | cost=49.28 | cpa=24.64 | cvr=40.0% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Leak Detection - London - East/SE | (E) Leak Detection - Essex | conversions=2.0 | cost=80.13 | cpa=40.06 | cvr=40.0% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Leak Detection - London - East/SE | (E) Leak Detection - Suffolk | conversions=2.0 | cost=90.36 | cpa=45.18 | cvr=50.0% | flags=['expensive_clicks', 'efficient_lead_generator']
+- Leak Detection - London - East/SE | Leak Detection - Greater London - PMax | conversions=2.0 | cost=55.27 | cpa=27.64 | cvr=1.32% | flags=['low_conversion_rate', 'efficient_lead_generator']
+
+Biggest click gainers
+- Electrical - Greater London | Electricians - Emergency - Surrey | clicks 1.57 -> 6 (282.17%)
+- Roofing - South West | Roofing - West Sussex - PMax | clicks 0.85 -> 3 (252.94%)
+- Roofing - Greater London | Roofing - Greater London - North - Exact | clicks 0.29 -> 1 (244.83%)
+- Leak Detection - London - East/SE | Boiler Pressure Loss - Greater London - PMax | clicks 33.86 -> 104 (207.15%)
+- Leak Detection - London - East/SE | Leak Detection - Greater London - PMax | clicks 57.71 -> 175 (203.24%)
+- Leak Detection - London - East/SE | Leak Detection - Essex - PMax | clicks 76.86 -> 232 (201.85%)
+- Leak Detection - London - East/SE | Leak Detection - Cambridgeshire - PMax | clicks 107.14 -> 290 (170.67%)
+- Leak Detection - London - East/SE | Leak Detection - Kent - PMax | clicks 86.29 -> 231 (167.7%)
+- Leak Detection - London - East/SE | Leak Detection - Norfolk - PMax | clicks 66.15 -> 173 (161.53%)
+- Leak Detection - London - East/SE | Leak Detection - Suffolk - PMax | clicks 85.99 -> 194 (125.61%)
+
+Biggest click decliners
+- Plumbing - London | Gas - Boiler Pressure Loss - Greater London - pMax - v2 | clicks 14.57 -> 0 (-100.0%)
+- Leak Detection - London - East/SE | (NW) Leak Detection - Bedfordshire | clicks 1.43 -> 0 (-100.0%)
+- Damp Solutions - Aspect | Damp and Mould - Greater London | clicks 11.86 -> 0 (-100.0%)
+- Roofing - East & South East | Roofing - Kent - PMax | clicks 0.14 -> 0 (-100.0%)
+- Roofing - North West | Roofing - Buckinghamshire - PMax | clicks 0.42 -> 0 (-100.0%)
+- Multi - Aspect | Fire Safety - Generic - Northamptonshire, Bedfordshire, Cambridgeshire - Exact | clicks 1.0 -> 0 (-100.0%)
+- Roofing - East & South East | Roofing - Essex - PMax | clicks 2.0 -> 0 (-100.0%)
+- Damp Solutions - Aspect | Damp and Mould - Kent - pMax | clicks 1.0 -> 0 (-100.0%)
+- Electrical - Greater London | Electricians - Locations - Surrey | clicks 2.14 -> 0 (-100.0%)
+- Projects - Aspect | Painting & Decorating - South East London | clicks 3.29 -> 0 (-100.0%)
+
+Biggest conversion decliners
+- Multi - Aspect | Pest Control London - Rodents - Transactional - PE | conversions 0.36 -> 0 (-100.0%)
+- Brand - Aspect | Brand - Home Counties (Outer) - Phrase Two | conversions 0.14 -> 0 (-100.0%)
+- Leak Detection - London - East/SE | (NW) Leak Detection - Northamptonshire | conversions 0.99 -> 0 (-100.0%)
+- Plumbing - London | Gas - Boiler Pressure Loss - Greater London - pMax - v2 | conversions 0.29 -> 0 (-100.0%)
+- Leak Detection - London - East/SE | (NW) Leak Detection - Bedfordshire | conversions 0.14 -> 0 (-100.0%)
+- Leak Detection - London - East/SE | (NW) Leak Detection - Hertfordshire | conversions 0.57 -> 0 (-100.0%)
+- Damp Solutions - Aspect | Damp and Mould - Greater London | conversions 0.43 -> 0 (-100.0%)
+- Drainage - Aspect | Drainage - Greater London - East SE - Exact | conversions 1.28 -> 0 (-100.0%)
+- Multi - Aspect | Windows & Doors - Generic - Greater London - Exact | conversions 0.14 -> 0 (-100.0%)
+- Drainage - East & South East | Drainage - Cambridgeshire - Generic | conversions 0.14 -> 0 (-100.0%)
+
+Biggest CVR decliners
+- Multi - Aspect | Pest Control London - Rodents - Transactional - PE | cvr 8.7% -> 0.0% (-100.0%)
+- Brand - Aspect | Brand - Home Counties (Outer) - Phrase Two | cvr 9.79% -> 0.0% (-100.0%)
+- Leak Detection - London - East/SE | (NW) Leak Detection - Northamptonshire | cvr 12.58% -> 0.0% (-100.0%)
+- Plumbing - London | Gas - Boiler Pressure Loss - Greater London - pMax - v2 | cvr 1.99% -> 0% (-100.0%)
+- Leak Detection - London - East/SE | (NW) Leak Detection - Bedfordshire | cvr 9.79% -> 0% (-100.0%)
+- Leak Detection - London - East/SE | (NW) Leak Detection - Hertfordshire | cvr 9.98% -> 0.0% (-100.0%)
+- Damp Solutions - Aspect | Damp and Mould - Greater London | cvr 3.63% -> 0% (-100.0%)
+- Drainage - Aspect | Drainage - Greater London - East SE - Exact | cvr 7.53% -> 0.0% (-100.0%)
+- Multi - Aspect | Windows & Doors - Generic - Greater London - Exact | cvr 5.45% -> 0.0% (-100.0%)
+- Drainage - East & South East | Drainage - Cambridgeshire - Generic | cvr 1.13% -> 0.0% (-100.0%)
+
+
+LLM REPORT
+================================================================================
+### 1. Executive Summary
+Yesterday's performance showed increased visibility and traffic volume compared to the typical daily baseline from the last 7 days, with impressions up 50% and clicks up 28%, all at a much lower cost per click (CPC down 57% to $1.57). This efficiency in bidding delivered more clicks for less money overall (total daily spend down 45% to $5,792). However, the business outcome suffered: leads (conversions) dropped 48% to 67, driven by a sharp 60% decline in conversion rate (CVR, the percentage of clicks turning into leads, from 4.51% to 1.81%). Cost per acquisition (CPA, cost per lead) edged up slightly to $86 despite cheaper clicks. The root issue appears to be post-click problems—users are engaging with ads (decent CTR of 2.04%) but not converting after landing—exacerbated by a surge in non-converting campaigns (271 vs. baseline 245) and 23% wasted spend (up from 0.8%). Only 46 of 317 active campaigns generated leads, compared to 180 of 425 in the baseline. Efficient campaigns like brand and select drainage/electrical ones deserve scaling, while pausing high-spend zeros is critical to protect budget.
+
+### 2. What Changed from Last7 to Yesterday
+The baseline (last7 daily average) represented normal operations: ~120k impressions, ~2,878 clicks, $10,585 spend, 130 leads, CTR 2.39% (clicks as % of impressions), CPC $3.68, CVR 4.51%, and CPA $81. Yesterday deviated as follows:
+
+- **Volume up**: Impressions rose 50% (181k), clicks +28% (3,695). This means ads showed more often and drove more traffic, likely from broader targeting or auction dynamics favoring us.
+- **Cost efficiency improved**: Total spend -45% ($5,792), CPC -57% ($1.57). We got more clicks for 57% less per click—bidding or competition softened.
+- **Engagement softened slightly**: CTR -15% (2.04%). Ads were seen more but clicked less proportionally, hinting at minor relevance dips.
+- **Conversions tanked**: Leads -48% (67), CVR -60% (1.81%). Clicks increased, but far fewer turned into leads.
+- **Efficiency mixed**: CPA +6% ($86)—cheaper traffic but even lower yield meant slightly higher cost per lead.
+- **Campaign landscape shifted**: Active campaigns down to 317 (from 425 avg), converting ones plummeted to 46 (from 180). Avg clicks per campaign up (11.7 vs. 6.8), but waste exploded: $1,328 wasted (23% of spend) vs. $85 (0.8%).
+
+No single spike or collapse, but a clear pattern: more cheap traffic, fewer quality leads.
+
+### 3. What Went Right
+- **Cheaper, higher-volume traffic**: CPC halved while impressions and clicks surged, stretching budget further—$5,792 bought 28% more clicks than baseline's $10,585. This bidding efficiency is a win, especially with avg cost per campaign down to $18 (from $25).
+- **Standout efficient campaigns**: A handful delivered strong results. For example, "Brand - Aspect | Brand - Greater London - Exact Two" generated 4 leads at $33 CPA and 16% CVR (clicks converting well post-click). "Drainage - North West | Drainage - Buckinghamshire - Generic" hit 4 leads at $26 CPA and 80% CVR—exceptional yield. Electrical emergency and select plumbing campaigns also shone with CPAs under $40 and CVRs >30%. These low-CPA winners (deserving more budget) offset some losses.
+- **Click growth in promising areas**: Leak Detection PMax campaigns (e.g., Cambridgeshire +171%, Essex +202%) and electrical emergencies (Surrey +282%) gained clicks massively, showing ad relevance or targeting improvements.
+- **Lower baseline waste amplified positives**: Baseline waste was negligible (0.8%), so yesterday's efficiencies stand out more.
+
+These rights kept total leads from collapsing entirely, proving pockets of strength.
+
+### 4. What Went Wrong
+- **Leads halved despite more clicks**: 3,695 clicks yielded only 67 leads (vs. baseline 2,878 clicks for 130), with CVR crashing 60%. High-visibility campaigns like "Plumbing & Heating - Central London | Display Demand Gen Plumbing Greater London - Non Conv" got 823 clicks (4.16% CTR) but zero leads—classic post-click failure.
+- **Waste exploded**: $1,328 (23% of spend) on non-converting campaigns, up from $85. Drainage campaigns dominated: e.g., "Drainage - Aspect | Drainage - Greater London - East SE - Exact" spent $118 on 6 clicks (7.79% CTR), zero leads.
+- **Too many zero-lead campaigns**: 271 non-converters (86% of active), vs. baseline 245 of 425. Converting campaigns dropped 74%.
+- **Low CTR in high-impression campaigns**: Leak Detection PMax (e.g., Cambridgeshire 16k impressions, 1.02% CTR) showed ads but weak engagement—poor ad relevance or targeting.
+- **Declines in key areas**: Conversion decliners like "Drainage - Aspect | Drainage - Greater London - East SE - Exact" (1.28 to 0 leads) and CVR drops (e.g., pest control 8.7% to 0%) signal sudden breakdowns.
+
+Overall, volume grew but quality eroded, burning budget on dead-end traffic.
+
+### 5. Why Leads Likely Decreased, Decreased, or Stayed Flat
+Leads decreased 48% primarily due to a 60% CVR drop despite 28% more clicks. Likely reasons from the numbers:
+- **Post-click breakdowns**: Strong CTR in many zero-lead campaigns (e.g., drainage 7-21% CTR, 823 plumbing clicks) but 0% CVR points to landing page mismatches, weak calls-to-action (CTAs), or lead form friction after clicks. Flags like "post_click_problem_likely" on high-click zeros reinforce this.
+- **Proliferation of non-converters**: Fewer converting campaigns (46 vs. 180) and more zeros (271) diluted focus—avg clicks per campaign rose, spreading thin.
+- **Slight ad engagement dip**: CTR -15% meant not all extra impressions converted to quality clicks.
+- **Possible tracking note**: With 271 campaigns at zero across the board, missing/broken conversion tracking is a possibility (not proven), but post-click flags dominate evidence.
+Not traffic volume (up) or cost (down)—it's conversion efficiency post-click.
+
+### 6. Which Campaigns Are Likely Wasting Spend and Why
+~23% of spend ($1,328) went to waste, mainly high-CTR/no-lead drainage/plumbing and low-CTR leak detection. Top offenders:
+- **Drainage high-spenders (expensive clicks, high CTR, 0 leads)**: "Drainage - Aspect | Drainage - Greater London - East SE - Exact" ($118, 6 clicks, 7.79% CTR)—strong engagement but no yield, likely post-click. Similarly, "Plumbing - London | Plumbing London - Generic - Transactional" ($116, 6 clicks, 6.9% CTR), "Drainage - East & South East | Drainage - Cambridgeshire - Generic" ($103, 7 clicks, 6.6% CTR).
+- **Massive volume no-results**: "Plumbing & Heating - Central London | Display Demand Gen Plumbing Greater London - Non Conv" ($86, 823 clicks, 4.16% CTR)—traffic quality or post-click catastrophe.
+- **Low CTR high-visibility**: Leak Detection PMax (e.g., Cambridgeshire 16k impressions, 1.02% CTR, 168 clicks)—weak ad relevance wasting impressions.
+These have "wasteful_spend" flags; pause them as they deploy money without return.
+
+### 7. Whether the Problem Looks More Like Traffic Quality, Ad Engagement, or Post-Click Conversion
+Primarily **post-click conversion issues** (e.g., $306 post-click problem cost vs. baseline $104; flags on high-CTR/high-click zeros like 823 plumbing clicks). Clicks up 28% with decent overall CTR (2.04%), but CVR -60%—users click relevant ads but don't convert. Secondary **traffic quality** problems ($458 cost on non-converting traffic; wasteful drainage). Ad engagement is minor (CTR dip, low-CTR leak detection), not dominant—impressions/CTR held up.
+
+### 8. What Should Be Done Immediately
+- Pause top 10 high-spend zero-lead campaigns (e.g., drainage Greater London East SE Exact, plumbing transactional, display demand gen)—saves ~$1,000+ today.
+- Scale budget 20-50% on top efficient lead-gen (e.g., Brand Greater London Exact Two, Drainage Buckinghamshire Generic, Electrical Emergency)—low CPA < $40, high CVR.
+- Check conversion tracking platform-wide (67 leads across 317 campaigns flags potential issues).
+- Reduce active campaigns to <200 by archiving low-CTR (<1.5%) PMax leak detection.
+
+### 9. What Should Be Tested Over the Next 7 Days
+- A/B test ad copy/CTAs in post-click suspects (e.g., drainage/plumbing): Strong headline + urgent offer vs. current.
+- Pause/resume tests on click gainers (leak detection PMax) to isolate CVR impact.
+- Bid adjustments: Cap CPC at $1.50 on waste-flagged campaigns; +20% on efficient ones.
+- Geo-targeting: Tighten outer London drainage to high-CVR areas like Buckinghamshire.
+- Campaign consolidation: Merge similar leak detection PMax into 3-5 high-performers.
+
+### 10. How to Increase Leads in a Practical Way
+Shift 30% budget from 271 non-converters to 46 winners (e.g., brand/drainage/electrical with CPA <$40, CVR >30%)—could add 20-30 leads daily at baseline efficiency. Fix post-click by auditing shared landing pages for CTAs/form friction (inferred from CVR crash). Cut waste to <5% via daily pauses. Leverage click gainers (leak detection PMax) with relevance tweaks to boost CVR back to 4%. Target: +50 leads via 20% more efficient spend.
+
+### 11. A Stakeholder-Friendly Action Plan with Priorities
+**High Priority (Do Today - Protect Budget)**:
+- Pause $1,328 waste campaigns (drainage/plumbing zeros).
+- Scale top 5 efficient (brand/drainage/electrical) +20-50% budget.
+
+**Medium Priority (Next 48 Hours - Stabilize)**:
+- Audit tracking; archive low-CTR leak detection PMax.
+- Consolidate to 200 campaigns.
+
+**Low Priority (Next Week - Optimize)**:
+- Run A/B ad/landing tests.
+- Geo/bid experiments.
+
+Expected: Halve waste, +20% leads in 7 days.
+
+### 12. A Concrete Tomorrow-Morning Checklist
+- [ ] Log in by 8 AM; pull yesterday's final data.
+- [ ] Pause 10+ high-waste campaigns (list: Drainage Greater London East SE, Plumbing Transactional, etc.).
+- [ ] Increase bids/budget on 5 efficient (Brand Exact Two, Drainage Bucks, Electrical Emergency).
+- [ ] Export converting campaigns list; email team top scalers.
+- [ ] Spot-check tracking: Verify 67 leads match platform.
+- [ ] Schedule low-CTR PMax review meeting.
+- [ ] Log actions; set alerts for CPA >$100 or CVR <2%.
