@@ -1,0 +1,19 @@
+1. **Improved**: Cost (-92.88%), CPC (-65.15%).
+
+2. **Declined**: Impressions (-72.66%), clicks (-79.58%), CTR (-25.31%).
+
+3. **Why leads low/zero**: Conversions = 0 today and yesterday; multiple campaigns flagged for high spend, no conversions.
+
+4. **Why leads increase/decrease**: No change (0% change); conversions = 0 both days.
+
+5. **Campaigns wasting money**: High spend, no conversions: Brand - Home Counties (Inner) - Phrase Two; Brand - Greater London - Exact Two; Brand - Greater London - Phrase Two; Drainage - Greater London - East SE - Exact; Drainage - Greater London - North West - Exact; Drainage - Greater London SW - Exact; Drainage - Kent - Generic; Drainage - Essex - Generic; Drainage - Cambridgeshire - Generic; Drainage - Suffolk - Generic; Drainage - Buckinghamshire - Generic; Drainage - Surrey - Generic; Drainage - East Sussex - Generic; (L) Leak Detection - Greater London; (L) Leak Detection - Locations - Greater London; Handyman - Generic - Greater London - Exact; Plumbing London - Locations - Transactional - E; Plumbing London - Generic - Transactional; Heating London - Generic - Transactional PE.
+
+6. **Immediate actions**:
+   - Pause all "high spend, no conversions" campaigns.
+   - Review/pause low CTR campaigns: Display Demand Gen Brand Commercial; Electricians - PMax - Surrey; Leak Detection PMax campaigns (Hampshire, Buckinghamshire, East Sussex, Norfolk, Hertfordshire, Berkshire, West Sussex, Cambridgeshire, Kent, Suffolk, Oxfordshire); Plumbing - Greater London - pMax; Roofing - Berkshire/Surrey - PMax.
+
+7. **Increase leads strategy**:
+   - Pause wasting campaigns to reallocate budget.
+   - Optimize low CTR campaigns: Improve ad relevance/copy, negative keywords, bid adjustments.
+   - Monitor/scale campaigns without issues for any emerging conversions.
+   - Test bid strategies on remaining campaigns to lower CPC further while targeting CTR >2.5%.

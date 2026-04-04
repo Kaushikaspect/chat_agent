@@ -7,4 +7,5 @@ dependencies = [
     "strands-agents-tools>=0.1.0",
     "python-dotenv>=1.0.0",
     "PyYAML>=6.0.2",
+    "google-ads>=30.0.0",
 ]
