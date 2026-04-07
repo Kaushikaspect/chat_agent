@@ -1,0 +1,452 @@
+[
+  {
+    "name": "AIApplication",
+    "fields": 13,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIApplicationConfig",
+    "fields": 11,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIInsightAction",
+    "fields": 13,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIInsightFeedback",
+    "fields": 14,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIInsightReason",
+    "fields": 20,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIInsightValue",
+    "fields": 18,
+    "activity": "\u2744\ufe0f Stagnant",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIPredictionEvent",
+    "fields": 10,
+    "activity": "\u274c Not Accessible",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIRecordInsight",
+    "fields": 21,
+    "activity": "\u2744\ufe0f Stagnant",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "AIUpdateRecordEvent",
+    "fields": 9,
+    "activity": "\u274c Not Accessible",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "API_Configuration__mdt",
+    "fields": 20,
+    "activity": "\u274c Not Accessible",
+    "category": "\u2699\ufe0f Config",
+    "score": 20,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": "Custom/config data"
+  },
+  {
+    "name": "API_Error_Log__ChangeEvent",
+    "fields": 25,
+    "activity": "\u274c Not Accessible",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "API_Error_Log__Share",
+    "fields": 8,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "API_Error_Log__c",
+    "fields": 25,
+    "activity": "No Data",
+    "category": "\u2699\ufe0f Config",
+    "score": 20,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": "Custom/config data"
+  },
+  {
+    "name": "AcceptedEventRelation",
+    "fields": 13,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "Account",
+    "fields": 168,
+    "activity": "\ud83d\udd25 Active",
+    "category": "\ud83d\udc65 Customer",
+    "score": 85,
+    "priority": "\ud83d\udd25 HIGH",
+    "explanation": "Customer relationship data + Currently active data"
+  },
+  {
+    "name": "AccountBrand",
+    "fields": 28,
+    "activity": "No Data",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountBrandShare",
+    "fields": 8,
+    "activity": "No Data",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountChangeEvent",
+    "fields": 164,
+    "activity": "\u274c Not Accessible",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountContactRelation",
+    "fields": 16,
+    "activity": "\ud83d\udd25 Active",
+    "category": "\ud83d\udc65 Customer",
+    "score": 85,
+    "priority": "\ud83d\udd25 HIGH",
+    "explanation": "Customer relationship data + Currently active data"
+  },
+  {
+    "name": "AccountContactRelationChangeEvent",
+    "fields": 16,
+    "activity": "\u274c Not Accessible",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountContactRole",
+    "fields": 11,
+    "activity": "No Data",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountContactRoleChangeEvent",
+    "fields": 11,
+    "activity": "\u274c Not Accessible",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountFeed",
+    "fields": 19,
+    "activity": "\ud83d\udd25 Active",
+    "category": "\ud83d\udc65 Customer",
+    "score": 85,
+    "priority": "\ud83d\udd25 HIGH",
+    "explanation": "Customer relationship data + Currently active data"
+  },
+  {
+    "name": "AccountHistory",
+    "fields": 9,
+    "activity": "\u274c Not Accessible",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountPartner",
+    "fields": 13,
+    "activity": "No Data",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "AccountShare",
+    "fields": 11,
+    "activity": "\ud83d\udd25 Active",
+    "category": "\ud83d\udc65 Customer",
+    "score": 85,
+    "priority": "\ud83d\udd25 HIGH",
+    "explanation": "Customer relationship data + Currently active data"
+  },
+  {
+    "name": "Account_Sector_Mapping__mdt",
+    "fields": 10,
+    "activity": "\u274c Not Accessible",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "Account_Sector_Postcode__mdt",
+    "fields": 12,
+    "activity": "\u274c Not Accessible",
+    "category": "\ud83d\udc65 Customer",
+    "score": 55,
+    "priority": "\u26a0\ufe0f MEDIUM",
+    "explanation": "Customer relationship data"
+  },
+  {
+    "name": "ActionLinkGroupTemplate",
+    "fields": 15,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionLinkTemplate",
+    "fields": 20,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlan",
+    "fields": 25,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanFeed",
+    "fields": 19,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanItem",
+    "fields": 16,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanItemDependency",
+    "fields": 13,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanShare",
+    "fields": 8,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanTemplate",
+    "fields": 18,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanTemplateItem",
+    "fields": 17,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanTemplateItemValue",
+    "fields": 17,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanTemplateShare",
+    "fields": 8,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanTemplateVersion",
+    "fields": 16,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlanTmplPkgConfig",
+    "fields": 12,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActionPlnTmplItmDependency",
+    "fields": 14,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTarget",
+    "fields": 28,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTargetFeed",
+    "fields": 19,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTargetHistory",
+    "fields": 9,
+    "activity": "\u274c Not Accessible",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTargetPlatform",
+    "fields": 14,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTargetPlatformHistory",
+    "fields": 9,
+    "activity": "\u274c Not Accessible",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTargetPlatformShare",
+    "fields": 8,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTargetSecureFTP",
+    "fields": 20,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  },
+  {
+    "name": "ActivationTargetShare",
+    "fields": 8,
+    "activity": "No Data",
+    "category": "Other",
+    "score": 0,
+    "priority": "\u2744\ufe0f LOW",
+    "explanation": ""
+  }
+]
