@@ -8,4 +8,5 @@ dependencies = [
     "python-dotenv>=1.0.0",
     "PyYAML>=6.0.2",
     "google-ads>=30.0.0",
+    "flask>=3.1.3",
 ]
